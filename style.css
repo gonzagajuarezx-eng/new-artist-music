@@ -1,0 +1,29 @@
+
+body, h1, h2, h3, h4, p, ul, li, a {margin:0;padding:0;font-family:'Poppins',sans-serif;}
+body {background: linear-gradient(135deg, #4facfe, #00f2fe); color:#fff;}
+header {display:flex;justify-content:space-between;align-items:center;padding:20px 50px;background-color:rgba(0,0,50,0.7);position:sticky;top:0;z-index:100;}
+header .logo {font-size:28px;font-weight:800;color:#fff;}
+header nav ul {list-style:none;display:flex;}
+header nav ul li {margin-left:20px;}
+header nav ul li a {text-decoration:none;color:#fff;font-weight:600;transition:0.3s;}
+header nav ul li a:hover {color:#ffd700;}
+.hero {text-align:center;padding:100px 20px;font-size:1.2rem;background: rgba(0,0,50,0.3);}
+#artists {padding:50px 20px;}
+#artists h2 {text-align:center;font-size:36px;margin-bottom:40px;text-shadow:2px 2px 5px #000080;}
+.artist-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;}
+.artist-card {background: rgba(0,0,100,0.5);border-radius:20px;padding:20px;text-align:center;transition: transform 0.4s ease, background 0.4s ease, box-shadow 0.4s ease; box-shadow:0 0 10px rgba(0,0,0,0.3);}
+.artist-card:hover {transform:translateY(-10px) scale(1.05);background: rgba(0,0,150,0.7); box-shadow:0 10px 30px rgba(0,0,50,0.5);}
+.artist-card img {width:100%;border-radius:15px;margin-bottom:15px;}
+.artist-card h3 {font-size:24px;margin-bottom:10px;color:#00ffff;}
+.artist-card h4 {margin-top:15px;}
+.artist-card ul {list-style:none;margin:10px 0;}
+.artist-card ul li {margin:5px 0;}
+.spotify-btn {display:inline-block;margin-top:10px;padding:10px 20px;background:#1DB954;color:#fff;border-radius:50px;text-decoration:none;font-weight:600;transition: all 0.3s;}
+.spotify-btn:hover {background:#1ed760;transform:scale(1.05);}
+#playlists {padding:50px 20px;text-align:center;}
+#playlists h2 {font-size:36px;margin-bottom:30px;text-shadow:2px 2px 5px #000080;}
+.playlist-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;justify-items:center;}
+.playlist-card {background: rgba(0,0,120,0.5);padding:20px;border-radius:15px;transition: transform 0.4s ease, background 0.4s ease;}
+.playlist-card:hover {transform:translateY(-5px) scale(1.03);background: rgba(0,0,180,0.7);}
+#contact {padding:50px 20px;text-align:center;}
+footer {text-align:center;padding:20px;background-color: rgba(0,0,50,0.7);}
